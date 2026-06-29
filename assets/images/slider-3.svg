@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" rx="40" fill="#69961B"/>
+  <circle cx="220" cy="190" r="130" fill="#EDF1F2" opacity="0.18"/>
+  <circle cx="980" cy="600" r="170" fill="#111B33" opacity="0.18"/>
+  <rect x="210" y="150" width="780" height="500" rx="34" fill="#EDF1F2" opacity="0.14"/>
+  <rect x="290" y="235" width="620" height="48" rx="18" fill="#EDF1F2"/>
+  <rect x="290" y="320" width="450" height="48" rx="18" fill="#EDF1F2"/>
+  <rect x="290" y="405" width="520" height="48" rx="18" fill="#EDF1F2"/>
+  <text x="290" y="535" fill="#111B33" font-family="Arial, sans-serif" font-size="56" font-weight="700">Support the Team</text>
+</svg>

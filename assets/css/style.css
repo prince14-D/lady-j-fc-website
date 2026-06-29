@@ -1,0 +1,41 @@
+:root {
+  --lj-primary: #111B33;
+  --lj-secondary: #19559A;
+  --lj-accent: #69961B;
+  --lj-surface: #FFFFFF;
+  --lj-bg: #EDF1F2;
+}
+
+body {
+  background: var(--lj-bg);
+}
+
+.btn-primary {
+  background: var(--lj-secondary);
+  border-color: var(--lj-secondary);
+}
+
+.btn-primary:hover {
+  background: #122C53;
+  border-color: #122C53;
+}
+
+.btn-outline-primary,
+.btn-secondary {
+  color: var(--lj-primary);
+  border-color: rgba(17, 27, 51, 0.16);
+}
+
+.badge,
+.eyebrow {
+  letter-spacing: 0.04em;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.gallery-frame {
+  border-radius: 24px;
+  overflow: hidden;
+}

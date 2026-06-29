@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" rx="40" fill="#19559A"/>
+  <path d="M0 620c180-80 260-120 420-108 175 14 210 112 378 112 170 0 250-78 402-120v296H0V620z" fill="#111B33" opacity="0.92"/>
+  <rect x="160" y="150" width="880" height="480" rx="34" fill="#EDF1F2" opacity="0.15"/>
+  <rect x="235" y="220" width="350" height="300" rx="28" fill="#EDF1F2"/>
+  <circle cx="410" cy="320" r="72" fill="#111B33"/>
+  <rect x="370" y="390" width="80" height="90" rx="18" fill="#69961B"/>
+  <rect x="650" y="235" width="300" height="34" rx="16" fill="#EDF1F2"/>
+  <rect x="650" y="300" width="240" height="24" rx="12" fill="#EDF1F2"/>
+  <rect x="650" y="348" width="270" height="24" rx="12" fill="#EDF1F2"/>
+  <text x="650" y="470" fill="#EDF1F2" font-family="Arial, sans-serif" font-size="58" font-weight="700">Player Detail</text>
+</svg>

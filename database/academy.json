@@ -1,0 +1,320 @@
+{
+    "site": {
+        "hero_title": "Building disciplined, fearless footballers for the next level.",
+        "hero_text": "Lady J Football Academy develops players through elite coaching, character, fitness, and match experience.",
+        "mission": "We help young female players grow into confident athletes with technical sharpness, tactical understanding, and leadership.",
+        "contact_email": "hello@ladyjfootballacademy.com",
+        "contact_phone": "+234 800 000 0000",
+        "address": "Lagos, Nigeria",
+        "donate_text": "Support kits, transport, nutrition, pitch access, and player development programs.",
+        "about_text": "Lady J Academy is a player-first football community built around development, discipline, and opportunity."
+    },
+    "coaches": [
+        {
+            "id": "coach-1",
+            "name": "Coach Janet Okafor",
+            "role": "Head Coach",
+            "bio": "Lead training, tactics, and player development.",
+            "photo": "",
+            "phone": "+234 800 100 0001",
+            "email": "janet@ladyjfootballacademy.com"
+        },
+        {
+            "id": "coach-2",
+            "name": "Coach Esther Musa",
+            "role": "Assistant Coach",
+            "bio": "Works on ball mastery, fitness, and finishing.",
+            "photo": "",
+            "phone": "+234 800 100 0002",
+            "email": "esther@ladyjfootballacademy.com"
+        },
+        {
+            "id": "coach-3",
+            "name": "Coach Grace Daniel",
+            "role": "Goalkeeper Coach",
+            "bio": "Develops reaction speed, positioning, and command of the box.",
+            "photo": "",
+            "phone": "+234 800 100 0003",
+            "email": "grace@ladyjfootballacademy.com"
+        }
+    ],
+    "parents": [
+        {
+            "id": "parent-1",
+            "name": "Mrs. Bello",
+            "player_name": "Amina Bello",
+            "phone": "+234 800 200 0001",
+            "email": "parent1@example.com",
+            "status": "active"
+        },
+        {
+            "id": "parent-2",
+            "name": "Mr. Chinedu",
+            "player_name": "Ruth Chinedu",
+            "phone": "+234 800 200 0002",
+            "email": "parent2@example.com",
+            "status": "active"
+        }
+    ],
+    "fixtures": [
+        {
+            "id": "fix-1",
+            "date": "2026-07-08",
+            "opponent": "Sunrise Academy",
+            "competition": "Friendly",
+            "venue": "Home",
+            "kickoff": "15:00",
+            "status": "upcoming",
+            "score": ""
+        },
+        {
+            "id": "fix-2",
+            "date": "2026-06-15",
+            "opponent": "River Queens",
+            "competition": "League",
+            "venue": "Away",
+            "kickoff": "16:00",
+            "status": "completed",
+            "score": "Lady J 3 - 1 River Queens"
+        }
+    ],
+    "news": [
+        {
+            "id": "news-1",
+            "title": "Academy pre-season camp begins",
+            "category": "Training",
+            "date": "2026-06-20",
+            "excerpt": "Players reported for conditioning, technical drills, and tactical sessions ahead of the season.",
+            "body": "The camp focuses on player fitness, teamwork, and match readiness for the new season."
+        },
+        {
+            "id": "news-2",
+            "title": "Top scorer award announced",
+            "category": "Awards",
+            "date": "2026-06-22",
+            "excerpt": "Amina Bello leads the squad with 18 goals so far this season.",
+            "body": "The award celebrates consistent finishing and leadership in the final third."
+        }
+    ],
+    "gallery": [
+        {
+            "id": "gal-1",
+            "title": "Training intensity",
+            "image": "assets/images/gallery-1.svg"
+        },
+        {
+            "id": "gal-2",
+            "title": "Match day focus",
+            "image": "assets/images/gallery-2.svg"
+        },
+        {
+            "id": "gal-3",
+            "title": "Celebration moments",
+            "image": "assets/images/gallery-3.svg"
+        },
+        {
+            "id": "gal-4",
+            "title": "Team unity",
+            "image": "assets/images/gallery-4.svg"
+        }
+    ],
+    "faqs": [
+        {
+            "q": "How do players register?",
+            "a": "Use the Player Registration page and submit the form for admin review."
+        },
+        {
+            "q": "Can parents pay fees online?",
+            "a": "Fees are tracked in the portal and the admin can record payments and status updates."
+        },
+        {
+            "q": "How are attendance and results managed?",
+            "a": "Coaches and admins update attendance and match results from their dashboard pages."
+        }
+    ],
+    "attendance": [
+        {
+            "player_name": "Amina Bello",
+            "present": 18,
+            "total": 20
+        },
+        {
+            "player_name": "Ruth Chinedu",
+            "present": 19,
+            "total": 20
+        },
+        {
+            "player_name": "Esther James",
+            "present": 17,
+            "total": 20
+        }
+    ],
+    "fees": [
+        {
+            "name": "Amina Bello",
+            "due": "0",
+            "status": "Paid"
+        },
+        {
+            "name": "Ruth Chinedu",
+            "due": "15000",
+            "status": "Pending"
+        }
+    ],
+    "leadership": [
+        {
+            "id": "lead-1",
+            "name": "Coach Janet Okafor",
+            "role": "Founder / Head Coach",
+            "bio": "Focused on technical growth, discipline, and confidence.",
+            "photo": ""
+        },
+        {
+            "id": "lead-2",
+            "name": "Coach Esther Musa",
+            "role": "Assistant Coach",
+            "bio": "Leads conditioning, ball mastery, and match preparation.",
+            "photo": ""
+        },
+        {
+            "id": "lead-3",
+            "name": "Coach Grace Daniel",
+            "role": "Team Manager",
+            "bio": "Coordinates welfare, logistics, and player support.",
+            "photo": ""
+        }
+    ],
+    "partners": [
+        {
+            "id": "partner-1",
+            "name": "Community Sports Trust",
+            "category": "Development Partner",
+            "website": "https://example.com",
+            "description": "Helping us grow access to equipment and community outreach."
+        },
+        {
+            "id": "partner-2",
+            "name": "Pitch House Media",
+            "category": "Media Partner",
+            "website": "https://example.com",
+            "description": "Capturing academy highlights and player stories."
+        }
+    ],
+    "players": [
+        {
+            "id": "player-1",
+            "name": "Amina Bello",
+            "username": "amina.bello",
+            "position": "Forward",
+            "number": "9",
+            "goals": 18,
+            "assists": 7,
+            "appearances": 21,
+            "nationality": "Nigeria",
+            "joined": "2024-01-10",
+            "bio": "Clinical finisher with strong movement in the box.",
+            "admin_notes": "Top scorer and first choice striker.",
+            "photo": "",
+            "status": "active",
+            "featured": 1,
+            "user_id": "user-player-1"
+        },
+        {
+            "id": "player-2",
+            "name": "Ruth Chinedu",
+            "username": "ruth.chinedu",
+            "position": "Midfielder",
+            "number": "8",
+            "goals": 11,
+            "assists": 12,
+            "appearances": 20,
+            "nationality": "Nigeria",
+            "joined": "2024-02-05",
+            "bio": "Creative central midfielder who controls tempo.",
+            "admin_notes": "Sets pressing rhythm and transitions.",
+            "photo": "",
+            "status": "active",
+            "featured": 1,
+            "user_id": "user-player-2"
+        },
+        {
+            "id": "player-3",
+            "name": "Esther James",
+            "username": "esther.james",
+            "position": "Defender",
+            "number": "4",
+            "goals": 2,
+            "assists": 3,
+            "appearances": 19,
+            "nationality": "Nigeria",
+            "joined": "2024-03-01",
+            "bio": "Reliable defender who reads danger early.",
+            "admin_notes": "Leadership quality in the back line.",
+            "photo": "",
+            "status": "active",
+            "featured": 0,
+            "user_id": "user-player-3"
+        }
+    ],
+    "users": [
+        {
+            "id": "user-admin-1",
+            "role": "admin",
+            "name": "Academy Admin",
+            "username": "admin@ladyjfc.com",
+            "password_hash": "$2y$10$M1OgAbEKDZ2R5d94U8rbjuHTU06zktUwkh7r9CkR4uO26Cvclvc5C",
+            "player_id": null
+        },
+        {
+            "id": "user-player-1",
+            "role": "player",
+            "name": "Amina Bello",
+            "username": "amina.bello",
+            "password_hash": "$2y$10$Xk9RLHNVh6B7LWuhmlLgAeqJqfP1PYSdqcFArEdCbMmczaauM5XbG",
+            "player_id": "player-1"
+        },
+        {
+            "id": "user-player-2",
+            "role": "player",
+            "name": "Ruth Chinedu",
+            "username": "ruth.chinedu",
+            "password_hash": "$2y$10$ngRAJUFW/7eeK8tXHRlLIOuOqAs.Ap0l1EYiDTtyc5eauSoxP49pe",
+            "player_id": "player-2"
+        },
+        {
+            "id": "user-player-3",
+            "role": "player",
+            "name": "Esther James",
+            "username": "esther.james",
+            "password_hash": "$2y$10$cEuq3l.95l6Y8z5bYRKqIeDna2d/W4or2Wj7sOCQJ.MYm20yc/PkO",
+            "player_id": "player-3"
+        },
+        {
+            "id": "user-coach-1",
+            "role": "coach",
+            "name": "Coach Janet Okafor",
+            "username": "coach.janet",
+            "password_hash": "$2y$10$4iG6QdfbATiU4Mg2YhHf4u4Q7z63dksRXLokBEkxuoWUbNbmcv1o2",
+            "player_id": null
+        },
+        {
+            "id": "user-parent-1",
+            "role": "parent",
+            "name": "Mrs. Bello",
+            "username": "parent.bello",
+            "password_hash": "$2y$10$EttX8tvsJcfgR5nrxgx5fez5.VAojZOhLkfjEFvSzlnKPRjxueE8e",
+            "player_id": null
+        },
+        {
+            "id": "user-parent-2",
+            "role": "parent",
+            "name": "Mr. Chinedu",
+            "username": "parent.chinedu",
+            "password_hash": "$2y$10$qlVSYk78rMcyOGB58Px6N.riD72h14tiEw72XBH8tlsnV7W2hb18K",
+            "player_id": null
+        }
+    ],
+    "messages": [],
+    "donations": [],
+    "registrations": []
+}
